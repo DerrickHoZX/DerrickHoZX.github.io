@@ -1,0 +1,9 @@
+---
+title: "Welcome to My Portfolio"
+---
+
+Hello! I'm Derrick, a student at the **Singapore Institute of Technology**. 
+This website serves as a digital gallery of my academic work, 
+including my data engineering projects and visualizations. 
+
+I am currently developing this site to showcase my skills in Quarto, R, and data storytelling.

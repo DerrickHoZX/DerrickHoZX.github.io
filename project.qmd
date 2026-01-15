@@ -1,0 +1,20 @@
+---
+title: "Python Programming Project"
+---
+
+## Airline Performance Analysis (Tri 1 2025)
+
+### Overview
+This project was completed during my first trimester at the **Singapore Institute of Technology**. The primary goal was to perform a deep-dive analysis into a global airline dataset to compare operational efficiency and determine which companies ranked as the best and worst in the industry.
+
+### Key Responsibilities
+* **Design & Development:** My group developed a Python-based analysis framework to clean and process raw flight data from multiple airline carriers.
+* **Data Analysis:** My group performed comparative analysis on key metrics such as departure delays, customer ratings, and safety scores to identify top-performing companies.
+* **Testing:** My group conducted validation tests on the dataset to ensure data integrity and handled missing values to prevent bias in the final rankings.
+
+> **Project Insight:** This task required significant use of the `pandas` library to aggregate thousands of rows of flight data into a readable format.
+
+### Outcome
+The project culminated in a data-driven presentation. By visualizing the correlations between flight costs and customer satisfaction, I was able to provide a clear recommendation on which airlines offered the best value and service quality.
+
+---

@@ -1,0 +1,29 @@
+---
+title: "Reflection on the use of GenAI"
+---
+
+## My Experience with Generative AI
+
+As part of the **AAI1001** assessment, I utilized Generative AI (Gemini) to assist in the construction and refinement of this personal portfolio website. Below is a reflection on how this tool influenced my development process.
+
+### Tool Selection and Rationale
+I chose to use **Gemini** as my primary GenAI tool. I selected it because of its ability to process complex technical documentation and provide real-time troubleshooting for Quarto and RStudio-specific issues. Its integration with my existing workflow allowed for a seamless transition from conceptualizing the site to writing the actual code.
+
+### Assistance in Completing the Assessment
+GenAI was instrumental in several key areas:
+* **Structural Planning:** It helped me organize the `_quarto.yml` file, ensuring that the navigation bar and output directory were correctly configured for GitHub Pages.
+* **Content Refinement:** I used the tool to polish the descriptions of my *Python Programming Project*. For example, it helped me clearly articulate the relationship between my airline dataset analysis and the quantitative findings.
+* **Troubleshooting:** When I encountered rendering errors in RStudio, the AI helped identify that a missing image file was the cause, saving me significant debugging time.
+
+### Benefits and Challenges
+**Benefits:**
+The most significant benefit was **efficiency**. The tool acted as a "pair programmer," providing immediate syntax suggestions for Markdown and YAML. It allowed me to focus more on the narrative of my projects rather than getting stuck on minor formatting details.
+
+**Challenges:**
+One challenge was ensuring the AI-generated code snippets aligned perfectly with the specific lab requirements. I had to be careful to review and modify the suggestions to ensure they accurately reflected my own academic work and met the SIT-specific submission guidelines.
+
+### Future Outlook
+I believe GenAI tools will be indispensable in my future studies and career in **Fintech**. These tools are not just for generating text; they are powerful aids for learning new programming languages, documenting complex codebases, and brainstorming data visualization strategies. Moving forward, I plan to use GenAI as a mentor to help me explore more advanced data engineering concepts.
+
+---
+*This page was developed with the assistance of GenAI to reflect on the integration of AI in modern academic workflows.*

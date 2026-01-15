@@ -1,11 +1,29 @@
 ---
-title: "temp_website"
+title: "Derrick's Digital Portfolio"
 ---
 
-This is a Quarto website.
+# Welcome to My Personal Website
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+::: {style="float:left; position: relative; top: 0px"}
+![](sit_logo.png){height="100px" style="margin-right: 20px; align: left"}
+:::
 
-```{r}
-1 + 1
-```
+### Introduction
+
+Hello! My name is **Derrick**, and I am currently a student at the **Singapore Institute of Technology (SIT)** pursuing a degree in **Applied Computing (Fintech)**. 
+
+This website is a project for my **AAI1001** module, designed to showcase my journey in learning data tools, web development with Quarto, and version control using GitHub.
+
+### Python Programming Foundation
+
+My journey into data engineering began with a focus on **Python programming**. In my previous trimester, I completed a comprehensive project involving:
+* **Data Analysis**: Evaluating global airline datasets to rank industry leaders based on operational metrics.
+* **Problem Solving**: Identifying service gaps and proposing automated solutions for real-world operational bottlenecks.
+* **Technical Skills**: Utilizing libraries like `pandas` and `matplotlib` to transform raw data into actionable insights.
+
+### My Goal
+I am passionate about turning raw data into meaningful insights. Through this portfolio, I aim to document my academic projects, share my technical skills, and reflect on the evolving landscape of **Artificial Intelligence** in engineering.
+
+---
+
+*Feel free to navigate through the tabs above to see my Python project details and my data visualization work.*

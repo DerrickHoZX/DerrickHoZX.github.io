@@ -2,9 +2,9 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "temp_website",
+    "title": "Derrick’s Digital Portfolio",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
+    "text": "Welcome to My Personal Website\n\n\n\n\nIntroduction\nHello! My name is Derrick, and I am currently a student at the Singapore Institute of Technology (SIT) pursuing a degree in Applied Computing (Fintech).\nThis website is a project for my AAI1001 module, designed to showcase my journey in learning data tools, web development with Quarto, and version control using GitHub.\n\n\nPython Programming Foundation\nMy journey into data engineering began with a focus on Python programming. In my previous trimester, I completed a comprehensive project involving: * Data Analysis: Evaluating global airline datasets to rank industry leaders based on operational metrics. * Problem Solving: Identifying service gaps and proposing automated solutions for real-world operational bottlenecks. * Technical Skills: Utilizing libraries like pandas and matplotlib to transform raw data into actionable insights.\n\n\nMy Goal\nI am passionate about turning raw data into meaningful insights. Through this portfolio, I aim to document my academic projects, share my technical skills, and reflect on the evolving landscape of Artificial Intelligence in engineering.\n\nFeel free to navigate through the tabs above to see my Python project details and my data visualization work."
   },
   {
     "objectID": "about.html",
@@ -12,5 +12,82 @@
     "title": "About",
     "section": "",
     "text": "About this site\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "project.html",
+    "href": "project.html",
+    "title": "Python Programming Project",
+    "section": "",
+    "text": "This project was completed during my first trimester at the Singapore Institute of Technology. The primary goal was to perform a deep-dive analysis into a global airline dataset to compare operational efficiency and determine which companies ranked as the best and worst in the industry.\n\n\n\n\nDesign & Development: My group developed a Python-based analysis framework to clean and process raw flight data from multiple airline carriers.\nData Analysis: My group performed comparative analysis on key metrics such as departure delays, customer ratings, and safety scores to identify top-performing companies.\nTesting: My group conducted validation tests on the dataset to ensure data integrity and handled missing values to prevent bias in the final rankings.\n\n\nProject Insight: This task required significant use of the pandas library to aggregate thousands of rows of flight data into a readable format.\n\n\n\n\nThe project culminated in a data-driven presentation. By visualizing the correlations between flight costs and customer satisfaction, I was able to provide a clear recommendation on which airlines offered the best value and service quality."
+  },
+  {
+    "objectID": "reflection.html",
+    "href": "reflection.html",
+    "title": "Reflection on the use of GenAI",
+    "section": "",
+    "text": "As part of the AAI1001 assessment, I utilized Generative AI (Gemini) to assist in the construction and refinement of this personal portfolio website. Below is a reflection on how this tool influenced my development process.\n\n\nI chose to use Gemini as my primary GenAI tool. I selected it because of its ability to process complex technical documentation and provide real-time troubleshooting for Quarto and RStudio-specific issues. Its integration with my existing workflow allowed for a seamless transition from conceptualizing the site to writing the actual code.\n\n\n\nGenAI was instrumental in several key areas: * Structural Planning: It helped me organize the _quarto.yml file, ensuring that the navigation bar and output directory were correctly configured for GitHub Pages. * Content Refinement: I used the tool to polish the descriptions of my Python Programming Project. For example, it helped me clearly articulate the relationship between my airline dataset analysis and the quantitative findings. * Troubleshooting: When I encountered rendering errors in RStudio, the AI helped identify that a missing image file was the cause, saving me significant debugging time.\n\n\n\nBenefits: The most significant benefit was efficiency. The tool acted as a “pair programmer,” providing immediate syntax suggestions for Markdown and YAML. It allowed me to focus more on the narrative of my projects rather than getting stuck on minor formatting details.\nChallenges: One challenge was ensuring the AI-generated code snippets aligned perfectly with the specific lab requirements. I had to be careful to review and modify the suggestions to ensure they accurately reflected my own academic work and met the SIT-specific submission guidelines.\n\n\n\nI believe GenAI tools will be indispensable in my future studies and career in Fintech. These tools are not just for generating text; they are powerful aids for learning new programming languages, documenting complex codebases, and brainstorming data visualization strategies. Moving forward, I plan to use GenAI as a mentor to help me explore more advanced data engineering concepts.\n\nThis page was developed with the assistance of GenAI to reflect on the integration of AI in modern academic workflows."
+  },
+  {
+    "objectID": "viz.html",
+    "href": "viz.html",
+    "title": "Data Visualization",
+    "section": "",
+    "text": "As part of my academic journey in data engineering, I analyzed whether official industry rankings align with actual passenger perceptions. This visualization was created to bridge the gap between formal accolades and raw consumer data.\n\n\n\n\n\nFigure 1: Scatter plot showing the correlation between official Skytrax ranks and average normalized sentiment scores for major airlines in 2025.\n\n\n\n\n\nWhat was visualized? This scatter plot visualizes two key quantitative variables for ten major airlines: * Official Skytrax Rank (X-axis): A numerical ranking where 1 represents the industry best. * Average Normalized Sentiment (Y-axis): A numerical score ranging from 0.0 to 0.10, derived from natural language processing (NLP) of passenger reviews.\nThe Story Behind the Task The task was inspired by a curiosity about whether “Top 10” lists truly reflect the passenger experience. While working on my Python project, I calculated a correlation coefficient (r = 0.18). This low value revealed a surprising story: an airline’s official rank is a weak predictor of its current passenger sentiment. For example, Hainan Airlines holds the 10th rank but boasts the highest sentiment score, while highly-ranked airlines like Singapore Airlines show more moderate sentiment levels.\nRationale for the Visualization * Scatter Plot Choice: I used a scatter plot because it is the most effective way to show the relationship (or lack thereof) between two independent numerical variables. * Trend Line: Including a dashed regression line helps the viewer immediately visualize the overall trend, making the weak correlation more apparent. * Reversed X-axis: By reversing the X-axis (from 10 down to 1), I ensured that the “best” rank (1) is positioned on the right, following the standard convention that “higher/better” values move toward the right of a graph. * Labeling: Individual data points are labeled with airline names (e.g., Qatar Airways, Emirates) to provide immediate context without requiring a separate legend."
+  },
+  {
+    "objectID": "project.html#name-of-your-project-e.g.-automated-greenhouse-system",
+    "href": "project.html#name-of-your-project-e.g.-automated-greenhouse-system",
+    "title": "Python Project",
+    "section": "",
+    "text": "This project was completed during my [Diploma/Previous Course] at [Institution Name]. The goal was to [explain the main objective, e.g., create a system that monitors soil moisture and automates watering].\n\n\n\n\nDesign & Development: Developed the logic for the system using [Language/Tool, e.g., Python/Arduino].\nData Analysis: Processed sensor data to determine optimal watering schedules.\nTesting: Conducted field tests to ensure the hardware was robust under different conditions.\n\n\n\n\nThe final result was [explain the success, e.g., a working prototype that reduced water wastage by 30%]. This project sparked my interest in Data Engineering, leading me to my current studies at SIT.\n\n\n\n\n\nProject B: [Short description of another minor project].\nProject C: [Short description of another minor project]."
+  },
+  {
+    "objectID": "project.html#python-project-for-tri-1-2025",
+    "href": "project.html#python-project-for-tri-1-2025",
+    "title": "Critical Thinking Project",
+    "section": "",
+    "text": "This project was completed during my previous trimester at Singapore Institute of Technology. The goal was to present a solution that addresses automated invoicing for construction companies.\n\n\n\n\nDesign & Development: To propose viable solution and details of the automation invoicing system for construction companies.\nData Analysis: Provide analysis on why the automated system addresses the issue that construction companies face.\nTesting: Conducted dummy data collection on the steps to take to get feedback."
+  },
+  {
+    "objectID": "project.html#the-final-presentation-involved-a-comprehensive-proposal-that-outlined-the-benefits-of-implementing-an-automated-invoicing-system-supported-by-data-analysis-and-feedback-from-dummy-data-testing.",
+    "href": "project.html#the-final-presentation-involved-a-comprehensive-proposal-that-outlined-the-benefits-of-implementing-an-automated-invoicing-system-supported-by-data-analysis-and-feedback-from-dummy-data-testing.",
+    "title": "Critical Thinking Project",
+    "section": "The final presentation involved a comprehensive proposal that outlined the benefits of implementing an automated invoicing system, supported by data analysis and feedback from dummy data testing.",
+    "text": "The final presentation involved a comprehensive proposal that outlined the benefits of implementing an automated invoicing system, supported by data analysis and feedback from dummy data testing."
+  },
+  {
+    "objectID": "docs/reflection.html",
+    "href": "docs/reflection.html",
+    "title": "Welcome to My Portfolio",
+    "section": "",
+    "text": "Hello! I’m Derrick, a student at the Singapore Institute of Technology. This website serves as a digital gallery of my academic work, including my data engineering projects and visualizations.\nI am currently developing this site to showcase my skills in Quarto, R, and data storytelling."
+  },
+  {
+    "objectID": "docs/viz.html",
+    "href": "docs/viz.html",
+    "title": "Welcome to My Portfolio",
+    "section": "",
+    "text": "Hello! I’m Derrick, a student at the Singapore Institute of Technology. This website serves as a digital gallery of my academic work, including my data engineering projects and visualizations.\nI am currently developing this site to showcase my skills in Quarto, R, and data storytelling."
+  },
+  {
+    "objectID": "project.html#airline-performance-analysis-tri-1-2025",
+    "href": "project.html#airline-performance-analysis-tri-1-2025",
+    "title": "Python Programming Project",
+    "section": "",
+    "text": "This project was completed during my first trimester at the Singapore Institute of Technology. The primary goal was to perform a deep-dive analysis into a global airline dataset to compare operational efficiency and determine which companies ranked as the best and worst in the industry.\n\n\n\n\nDesign & Development: My group developed a Python-based analysis framework to clean and process raw flight data from multiple airline carriers.\nData Analysis: My group performed comparative analysis on key metrics such as departure delays, customer ratings, and safety scores to identify top-performing companies.\nTesting: My group conducted validation tests on the dataset to ensure data integrity and handled missing values to prevent bias in the final rankings.\n\n\nProject Insight: This task required significant use of the pandas library to aggregate thousands of rows of flight data into a readable format.\n\n\n\n\nThe project culminated in a data-driven presentation. By visualizing the correlations between flight costs and customer satisfaction, I was able to provide a clear recommendation on which airlines offered the best value and service quality."
+  },
+  {
+    "objectID": "viz.html#official-skytrax-rank-vs.-passenger-sentiment-2025",
+    "href": "viz.html#official-skytrax-rank-vs.-passenger-sentiment-2025",
+    "title": "Data Visualization",
+    "section": "",
+    "text": "As part of my academic journey in data engineering, I analyzed whether official industry rankings align with actual passenger perceptions. This visualization was created to bridge the gap between formal accolades and raw consumer data.\n\n\n\n\n\nFigure 1: Scatter plot showing the correlation between official Skytrax ranks and average normalized sentiment scores for major airlines in 2025.\n\n\n\n\n\nWhat was visualized? This scatter plot visualizes two key quantitative variables for ten major airlines: * Official Skytrax Rank (X-axis): A numerical ranking where 1 represents the industry best. * Average Normalized Sentiment (Y-axis): A numerical score ranging from 0.0 to 0.10, derived from natural language processing (NLP) of passenger reviews.\nThe Story Behind the Task The task was inspired by a curiosity about whether “Top 10” lists truly reflect the passenger experience. While working on my Python project, I calculated a correlation coefficient (r = 0.18). This low value revealed a surprising story: an airline’s official rank is a weak predictor of its current passenger sentiment. For example, Hainan Airlines holds the 10th rank but boasts the highest sentiment score, while highly-ranked airlines like Singapore Airlines show more moderate sentiment levels.\nRationale for the Visualization * Scatter Plot Choice: I used a scatter plot because it is the most effective way to show the relationship (or lack thereof) between two independent numerical variables. * Trend Line: Including a dashed regression line helps the viewer immediately visualize the overall trend, making the weak correlation more apparent. * Reversed X-axis: By reversing the X-axis (from 10 down to 1), I ensured that the “best” rank (1) is positioned on the right, following the standard convention that “higher/better” values move toward the right of a graph. * Labeling: Individual data points are labeled with airline names (e.g., Qatar Airways, Emirates) to provide immediate context without requiring a separate legend."
+  },
+  {
+    "objectID": "reflection.html#my-experience-with-generative-ai",
+    "href": "reflection.html#my-experience-with-generative-ai",
+    "title": "Reflection on the use of GenAI",
+    "section": "",
+    "text": "As part of the AAI1001 assessment, I utilized Generative AI (Gemini) to assist in the construction and refinement of this personal portfolio website. Below is a reflection on how this tool influenced my development process.\n\n\nI chose to use Gemini as my primary GenAI tool. I selected it because of its ability to process complex technical documentation and provide real-time troubleshooting for Quarto and RStudio-specific issues. Its integration with my existing workflow allowed for a seamless transition from conceptualizing the site to writing the actual code.\n\n\n\nGenAI was instrumental in several key areas: * Structural Planning: It helped me organize the _quarto.yml file, ensuring that the navigation bar and output directory were correctly configured for GitHub Pages. * Content Refinement: I used the tool to polish the descriptions of my Python Programming Project. For example, it helped me clearly articulate the relationship between my airline dataset analysis and the quantitative findings. * Troubleshooting: When I encountered rendering errors in RStudio, the AI helped identify that a missing image file was the cause, saving me significant debugging time.\n\n\n\nBenefits: The most significant benefit was efficiency. The tool acted as a “pair programmer,” providing immediate syntax suggestions for Markdown and YAML. It allowed me to focus more on the narrative of my projects rather than getting stuck on minor formatting details.\nChallenges: One challenge was ensuring the AI-generated code snippets aligned perfectly with the specific lab requirements. I had to be careful to review and modify the suggestions to ensure they accurately reflected my own academic work and met the SIT-specific submission guidelines.\n\n\n\nI believe GenAI tools will be indispensable in my future studies and career in Fintech. These tools are not just for generating text; they are powerful aids for learning new programming languages, documenting complex codebases, and brainstorming data visualization strategies. Moving forward, I plan to use GenAI as a mentor to help me explore more advanced data engineering concepts.\n\nThis page was developed with the assistance of GenAI to reflect on the integration of AI in modern academic workflows."
   }
 ]

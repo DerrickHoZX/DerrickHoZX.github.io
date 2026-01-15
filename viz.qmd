@@ -1,0 +1,27 @@
+---
+title: "Data Visualization"
+---
+
+## Official Skytrax Rank vs. Passenger Sentiment (2025)
+
+As part of my academic journey in data engineering, I analyzed whether official industry rankings align with actual passenger perceptions. This visualization was created to bridge the gap between formal accolades and raw consumer data.
+
+### The Visualization
+
+![Figure 1: Scatter plot showing the correlation between official Skytrax ranks and average normalized sentiment scores for major airlines in 2025.](scatter_official_rank_vs_sentiment.png){width=100%}
+
+### Content and Rationale
+
+**What was visualized?**
+This scatter plot visualizes two key quantitative variables for ten major airlines:
+* **Official Skytrax Rank (X-axis):** A numerical ranking where 1 represents the industry best.
+* **Average Normalized Sentiment (Y-axis):** A numerical score ranging from 0.0 to 0.10, derived from natural language processing (NLP) of passenger reviews.
+
+**The Story Behind the Task**
+The task was inspired by a curiosity about whether "Top 10" lists truly reflect the passenger experience. While working on my Python project, I calculated a **correlation coefficient (r = 0.18)**. This low value revealed a surprising story: an airline's official rank is a weak predictor of its current passenger sentiment. For example, **Hainan Airlines** holds the 10th rank but boasts the highest sentiment score, while highly-ranked airlines like **Singapore Airlines** show more moderate sentiment levels.
+
+**Rationale for the Visualization**
+* **Scatter Plot Choice:** I used a scatter plot because it is the most effective way to show the relationship (or lack thereof) between two independent numerical variables.
+* **Trend Line:** Including a dashed regression line helps the viewer immediately visualize the overall trend, making the weak correlation more apparent.
+* **Reversed X-axis:** By reversing the X-axis (from 10 down to 1), I ensured that the "best" rank (1) is positioned on the right, following the standard convention that "higher/better" values move toward the right of a graph.
+* **Labeling:** Individual data points are labeled with airline names (e.g., **Qatar Airways**, **Emirates**) to provide immediate context without requiring a separate legend.
